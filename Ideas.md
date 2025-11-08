@@ -17,6 +17,19 @@ A database of events in a geographic area such as concerts, farmers markets and 
 * Search for events on a given date or date range.
 * Search for events of specific types or subtypes, eg farmers markets or punk rock concerts
 
+# Tech challenges
+
+* Storing in a way that allows the various types of searching
+* Automatically discovering and importing data from many different sources
+* Manually pulling in data - how to make this as fast as possible?
+
+## Updating sources
+
+* Need to walk each venue and have a way to identify events listed on that venue
+* Need to store last time it was walked, prioritize based on this
+* Need to audit venues that have automatic polling periodically, how to detect quality is decreasing
+* Need to find clever ways to automate as much as possible, eg process images that have the event data graphically represented.
+
 # Example Data
 
 ## Concerts
