@@ -30,6 +30,14 @@ A database of events in a geographic area such as concerts, farmers markets and 
 * Need to audit venues that have automatic polling periodically, how to detect quality is decreasing
 * Need to find clever ways to automate as much as possible, eg process images that have the event data graphically represented.
 
+# Admin dashboard
+
+* Metrics main page
+* Manual source queue
+* Automated source queue
+* Add venue/event
+* Remove venue/event
+
 # Example Data
 
 ## Concerts
