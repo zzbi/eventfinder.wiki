@@ -1,0 +1,87 @@
+# Overview
+
+A database of events in a geographic area such as concerts, farmers markets and fairs.
+
+# Features
+
+* Search for events in your area with filters like distance, type, date.
+* Create filters that notify you if events matching are happening soon.
+* Create routes that chain together events that you can follow.
+
+# Search types
+
+* Search for events within a distance or time from a location.
+* Search for events on a given date or date range.
+* Search for events of specific types or subtypes, eg farmers markets or punk rock concerts
+
+# Example Data
+
+## Concerts
+
+Venue:
+`
+id: 12345
+name: Ralph's Rock n Roll Diner
+link: www.bll
+street: 1234 Worcester Rd
+city: Worcester
+state: MA
+lat: 42.12345
+lng: 36.12345
+type: [ concert, comedy, open mic ]
+`
+
+Event:
+`
+venue_id: 12345
+event_id: 54321
+link: www.rock/song
+type: concert
+subtype: [ punk, emo ]
+startdate: 2025-01-01 00:00:00
+enddate: 2025-01-01 04:00:00
+bands: [ flo jos, mongo bongos, fly bye nights ]
+entryfee: 10
+age: 21
+`
+
+## Farmers market
+
+Venue:
+`
+id: 12345
+name: Academy Hill
+link: www.blll
+street: 14 Academy Rd
+city: Westminster
+state: MA
+lat: 42.12345
+lng: 36.12345
+type: [ concert, farmers market, festival ]
+`
+
+Event:
+`
+venue_id: 12345
+event_id: 54321
+link: www.bll/concert
+type: concert
+subtype: [ folk ]
+startdate: 2025-01-01 00:00:00
+enddate: 2025-01-01 04:00:00
+bands: [ the elderly five, ukelele grannies ]
+entryfee: 0
+age: all
+`
+
+`
+venue_id: 12345
+event_id: 54321
+type: farmers market
+link: www.alkwje/farmer
+startdate: 2025-01-01 00:00:00
+enddate: 2025-01-01 04:00:00
+vendors: [ cow place, veggie place, sharpeners galore ]
+entryfee: 0
+age: all
+`
