@@ -8,7 +8,7 @@ A database of events in a geographic area such as concerts, farmers markets and 
 * Create filters that notify you if events matching are happening soon.
 * Create routes that chain together events that you can follow.
 * Allow users to manage private events that can be shared with their friends eg all their facebook friends or some other social group mechanism.
->  or just pull in FROM facebook? does facebook have events? can i have my facebook account linked and pull events my friends post into this app to get all my event tracking in one place?
+    * or just pull in FROM facebook? does facebook have events? can i have my facebook account linked and pull events my friends post into this app to get all my event tracking in one place?
 
 # Search types
 
