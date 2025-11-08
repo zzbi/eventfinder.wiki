@@ -32,7 +32,7 @@ type: [ concert, comedy, open mic ]
 ```
 
 Event:
-`
+```
 venue_id: 12345
 event_id: 54321
 link: www.rock/song
@@ -43,12 +43,12 @@ enddate: 2025-01-01 04:00:00
 bands: [ flo jos, mongo bongos, fly bye nights ]
 entryfee: 10
 age: 21
-`
+```
 
 ## Farmers market
 
 Venue:
-`
+```
 id: 12345
 name: Academy Hill
 link: www.blll
@@ -58,10 +58,10 @@ state: MA
 lat: 42.12345
 lng: 36.12345
 type: [ concert, farmers market, festival ]
-`
+```
 
 Event:
-`
+```
 venue_id: 12345
 event_id: 54321
 link: www.bll/concert
@@ -72,9 +72,9 @@ enddate: 2025-01-01 04:00:00
 bands: [ the elderly five, ukelele grannies ]
 entryfee: 0
 age: all
-`
+```
 
-`
+```
 venue_id: 12345
 event_id: 54321
 type: farmers market
@@ -84,4 +84,4 @@ enddate: 2025-01-01 04:00:00
 vendors: [ cow place, veggie place, sharpeners galore ]
 entryfee: 0
 age: all
-`
+```
