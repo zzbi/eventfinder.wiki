@@ -19,7 +19,7 @@ A database of events in a geographic area such as concerts, farmers markets and 
 ## Concerts
 
 Venue:
-`
+```
 id: 12345
 name: Ralph's Rock n Roll Diner
 link: www.bll
@@ -29,7 +29,7 @@ state: MA
 lat: 42.12345
 lng: 36.12345
 type: [ concert, comedy, open mic ]
-`
+```
 
 Event:
 `
